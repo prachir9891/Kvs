@@ -25,7 +25,7 @@ export default function Contact() {
             'Phone: ' + data.get('phone'),
         ].join('\n');
         const subject = 'KVS Solution inquiry - ' + data.get('type');
-        window.location.href = 'mailto:kvslocker39@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+        window.location.href = 'mailto:kvslocker81@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
         setDraftOpened(true);
     }
 
@@ -50,7 +50,7 @@ export default function Contact() {
                             <div className="recovery-contact-methods">
                                 <a href="tel:+919739694929"><span className="recovery-icon-box"><Phone size={22} /></span><span><strong>Call us</strong><small>+91 97396 94929</small></span><ArrowUpRight size={17} /></a>
                                 <a href="https://wa.me/919739694929" target="_blank" rel="noopener noreferrer"><span className="recovery-icon-box"><MessageCircle size={22} /></span><span><strong>WhatsApp</strong><small>Chat with our partner team</small></span><ArrowUpRight size={17} /></a>
-                                <a href="mailto:kvslocker39@gmail.com"><span className="recovery-icon-box"><Mail size={22} /></span><span><strong>Email us</strong><small>kvslocker39@gmail.com</small></span><ArrowUpRight size={17} /></a>
+                                <a href="mailto:kvslocker81@gmail.com"><span className="recovery-icon-box"><Mail size={22} /></span><span><strong>Email us</strong><small>kvslocker81@gmail.com</small></span><ArrowUpRight size={17} /></a>
                                 <div><span className="recovery-icon-box"><MapPin size={22} /></span><span><strong>Our office</strong><small>#417, Dinnur Main Road, near Tree Park Metro Station and International Tech Park, Whitefield, Bengaluru, Karnataka 560067</small></span></div>
                             </div>
                         </aside>

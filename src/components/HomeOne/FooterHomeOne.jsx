@@ -83,7 +83,7 @@ function FooterHomeOne({ className }) {
                                         <Link to="/faq">FAQ</Link>
                                     </li>
                                     <li>
-                                        <Link to="/about-us">Privacy Policy</Link>
+                                        <Link to="/privacy-policy">Privacy Policy</Link>
                                     </li>
                                     <li>
                                         <Link to="/contact">Careers</Link>
@@ -117,7 +117,7 @@ function FooterHomeOne({ className }) {
             minWidth: "18px",
           }}
         ></i>
-        <span>kvslocker39@gmail.com</span>
+        <span>kvslocker81@gmail.com</span>
       </a>
     </li>
 

@@ -86,11 +86,12 @@ export function RecoveryFooter() {
                         <Link to="/about-us">About us</Link>
                         <Link to="/blogs">Blogs &amp; insights</Link>
                         <Link to="/faq">FAQs</Link>
+                        <Link to="/privacy-policy">Privacy Policy</Link>
                         <Link to="/contact">Contact us</Link>
                     </div>
                     <div>
                         <h3>Get in touch</h3>
-                        <a href="mailto:kvslocker39@gmail.com"><Mail size={16} /> kvslocker39@gmail.com</a>
+                        <a href="mailto:kvslocker81@gmail.com"><Mail size={16} /> kvslocker81@gmail.com</a>
                         <a href="tel:+919739694929"><Phone size={16} /> +91 97396 94929</a>
                         <a href="tel:+916361278256"><Phone size={16} /> +91 63612 78256</a>
                         <p>#417, Dinnur Main Road, Whitefield, Bengaluru, Karnataka 560067</p>

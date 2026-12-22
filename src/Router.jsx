@@ -20,6 +20,7 @@ import Shops from "./components/Shops/index.jsx";
 import ShopDetails from './components/Shops/Details';
 import Layout from "./components/Helper/Layout.jsx";
 import PartnerPage from "./components/Recovery/PartnerPage.jsx";
+import PrivacyPolicy from "./components/Recovery/PrivacyPolicy.jsx";
 import AboutUsCopy3 from "./components/AboutUsCopy3/index.jsx"
 import FAQPage from "./components/FAQPage/FAQPage.jsx"  
 const router = createBrowserRouter([
@@ -163,6 +164,10 @@ element:<SingleNews />
       {
         path: "/faq",
         element: <FAQPage />
+      },
+      {
+        path: "/privacy-policy",
+        element: <PrivacyPolicy />
       },
       {
         path: "/shops/shop-details",

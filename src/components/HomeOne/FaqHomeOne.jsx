@@ -132,7 +132,7 @@ function FaqHomeOne({ className }) {
                     >
                       <div className="inner">
                         <p>
-                          Contact our distributor support team via email at kvslocker39@gmail.com or through the app&apos;s help section.
+                          Contact our distributor support team via email at kvslocker81@gmail.com or through the app&apos;s help section.
                         </p>
                       </div>
                     </div>
@@ -444,7 +444,7 @@ function FaqHomeOne({ className }) {
                     >
                       <div className="inner">
                         <p>
-                          Reach out to our support team at kvslocker39@gmail.com or visit the contact section on our website for assistance.
+                          Reach out to our support team at kvslocker81@gmail.com or visit the contact section on our website for assistance.
                         </p>
                       </div>
                     </div>

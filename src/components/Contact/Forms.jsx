@@ -40,7 +40,7 @@ function Forms() {
                                     <h5>Support</h5>
                                     <p>
                                         <i className="fal fa-envelope"></i>
-                                        kvslocker39@gmail.com
+                                        kvslocker81@gmail.com
                                     </p>
                                 </div>
                                 <div className="ab-social">
