@@ -31,7 +31,7 @@ function SingleNews() {
   "/blogs/emi-locking-payment-security": Blog7,
   "/blogs/integrating-emi-locking-keys": Blog8,
   "/blogs/how-emi-locking-protects-financed-devices": Blog1HomePage,
-  "/blogs/inside-safe-emi-locker-smart-device-locking-explained": Blog2HomePage,
+  "/blogs/inside-kvs-solution-smart-device-locking-explained": Blog2HomePage,
   "/blogs/the-technology-behind-emi-based-device-control": Blog3HomePage,
   "/blogs/common-myths-about-emi-locking-systems": Blog4HomePage,       
   };
@@ -64,8 +64,8 @@ function SingleNews() {
 
   "/blogs/how-emi-locking-protects-financed-devices":
     "How EMI Locking Protects Financed Devices",
-    "/blogs/inside-safe-emi-locker-smart-device-locking-explained":
-    "Inside Safe EMI Locker: Smart Device Locking Explained",
+    "/blogs/inside-kvs-solution-smart-device-locking-explained":
+    "Inside KVS Solution: Smart Device Locking Explained",
     "/blogs/the-technology-behind-emi-based-device-control":
     "The Technology Behind EMI-Based Device Control",
     "/blogs/common-myths-about-emi-locking-systems":

@@ -1,4 +1,4 @@
-import {createBrowserRouter, RouterProvider} from "react-router-dom";
+import {createBrowserRouter, Navigate, RouterProvider} from "react-router-dom";
 import HomeOne from "./components/HomeOne/index.jsx";
 import HomeTwo from "./components/HomeTwo/index.jsx";
 import HomeThree from "./components/HomeThree/index.jsx";
@@ -119,8 +119,11 @@ element:<SingleNews />
 path:"/blogs/how-emi-locking-protects-financed-devices",
 element:<SingleNews />
 },
-{path:"/blogs/inside-safe-emi-locker-smart-device-locking-explained",
+{path:"/blogs/inside-kvs-solution-smart-device-locking-explained",
 element:<SingleNews />
+},
+{path:"/blogs/inside-safe-emi-locker-smart-device-locking-explained",
+element:<Navigate to="/blogs/inside-kvs-solution-smart-device-locking-explained" replace />
 },
 {path:"/blogs/common-myths-about-emi-locking-systems",
 element:<SingleNews />

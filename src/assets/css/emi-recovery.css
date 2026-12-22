@@ -1,4 +1,4 @@
-/* Safe EMI Locker marketing pages */
+/* KVS Solution marketing pages */
 :root {
   --recovery-ink: #172b40;
   --recovery-muted: #536579;
@@ -640,26 +640,54 @@
 
 /* Resources cards and article pages */
 .recovery-resources-page { --blog-card-blue: #102947; }
-.recovery-resources-page .post-item-1 { display: flex; flex-direction: column; height: calc(100% - 30px); isolation: isolate; background: var(--blog-card-blue); border-color: #24415f; }
-.recovery-resources-page .post-item-1:hover,
-.recovery-resources-page .post-item-1:focus-within { border-color: #7da0c0; }
-.recovery-resources-page .post-item-1 > img {
-  height: auto;
-  aspect-ratio: 3 / 2;
-  object-fit: cover;
-  mix-blend-mode: luminosity;
-  filter: grayscale(1) contrast(1.12);
+.recovery-resources-page .post-item-1 {
+  display: flex;
+  flex-direction: column;
+  height: calc(100% - 30px);
+  border: 1px solid #31506e;
+  border-radius: 22px;
+  overflow: visible;
+  background: linear-gradient(150deg,#244563 0%,var(--blog-card-blue) 38%,#0d223b 100%);
+  box-shadow: 0 8px 24px #10294719, inset 0 1px 0 #ffffff16;
+  transition: border-color .25s ease, box-shadow .3s ease, transform .3s ease;
 }
-.recovery-resources-page .popular-post img { filter: grayscale(1) sepia(1) hue-rotate(165deg) saturate(2.2) contrast(1.08); }
-.recovery-resources-page .b-post-details { display: flex; flex: 1; flex-direction: column; background: var(--blog-card-blue); }
-.recovery-resources-page .bp-meta { flex-wrap: wrap; gap: 6px 14px; }
-.recovery-resources-page .bp-meta a { color: #c7d9ea; margin-right: 0; font-size: 12px; line-height: 1.4; }
-.recovery-resources-page .bp-meta a i { color: #b4d0e8; margin-right: 5px; }
-.recovery-resources-page .bp-meta a:hover { color: #fff; }
-.recovery-resources-page .post-item-1 .b-post-details h3 a { color: #f5f8fc; }
-.recovery-resources-page .post-item-1 .b-post-details h3 a:hover { color: #c7d9ea; }
-.recovery-resources-page .post-item-1 .b-post-details .read-more { margin-top: auto; color: #b4d0e8; }
-.recovery-resources-page .post-item-1 .b-post-details .read-more:hover { color: #fff; }
+.recovery-resources-page .post-item-1:hover,
+.recovery-resources-page .post-item-1:focus-within { border-color: #8aaecf; box-shadow: 0 18px 38px #10294730, inset 0 1px 0 #ffffff2d; }
+.recovery-blog-card-link { display: flex; flex: 1; flex-direction: column; min-width: 0; padding: 10px; border-radius: 21px; color: #f5f8fc; text-decoration: none; }
+.recovery-blog-card-link:hover { color: #f5f8fc; }
+.recovery-blog-art {
+  position: relative;
+  display: block;
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  background: #0b223b;
+  border: 1px solid #abc9e226;
+  border-radius: 13px;
+}
+.recovery-resources-page .recovery-blog-art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px !important;
+  transition: transform .6s cubic-bezier(.2,.7,.3,1);
+}
+.recovery-blog-card-link:hover .recovery-blog-art img { transform: scale(1.045); }
+.recovery-resources-page .post-item-1 .b-post-details { display: flex; flex: 1; flex-direction: column; background: transparent; padding: 21px 14px 10px !important; }
+.recovery-resources-page .bp-meta { display: flex; flex-wrap: wrap; gap: 7px 16px; margin: 0 0 14px; color: #b9cde0; }
+.recovery-resources-page .bp-meta span { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; line-height: 1.4; font-weight: 500; }
+.recovery-resources-page .bp-meta svg { color: #92b6d5; flex-shrink: 0; }
+.recovery-resources-page .post-item-1 .b-post-details h3 { color: #f5f8fc; font-size: 21px; font-weight: 700; line-height: 1.35; letter-spacing: -.025em; padding: 0; margin: 0 0 20px; }
+.recovery-resources-page .post-item-1 .b-post-details .read-more { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: auto; padding-top: 12px; border-top: 1px solid #c7d9ea26; color: #c7d9ea; font-size: 13px; font-weight: 700; }
+.recovery-resources-page .read-more svg { display: block; flex-shrink: 0; width: 36px; height: 36px; padding: 9px; border-radius: 50%; background: #d6e3ef; color: var(--blog-card-blue); transition: transform .25s ease, background .25s ease; }
+.recovery-blog-card-link:hover .read-more, .recovery-blog-card-link:focus-visible .read-more { color: #fff; }
+.recovery-blog-card-link:hover .read-more svg, .recovery-blog-card-link:focus-visible .read-more svg { transform: translate(2px,-2px); background: #f4f8fc; }
+.recovery-resources-page .popular-post img { object-fit: cover; border-radius: 9px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .recovery-resources-page .post-item-1, .recovery-resources-page .recovery-blog-art img, .recovery-resources-page .read-more svg { transition: none; }
+  .recovery-resources-page .post-item-1:hover, .recovery-blog-card-link:hover .recovery-blog-art img, .recovery-blog-card-link:hover .read-more svg, .recovery-blog-card-link:focus-visible .read-more svg { transform: none; }
+}
 
 .recovery-resources-page .blog-sidebar .widget-title { border-bottom-color: var(--recovery-line); }
 .recovery-resources-page .search-form input[type="search"] { color: var(--recovery-ink); }

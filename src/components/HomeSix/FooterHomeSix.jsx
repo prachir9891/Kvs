@@ -12,7 +12,7 @@ function FooterHomeSix() {
                             <div className="footer-about-widget footer-about-widget-6">
                                 <div className="logo">
                                     <Link to="/">
-                                        <img src={logo} alt="Safe EMI Locker" />
+                                        <img src={logo} alt="KVS Solution" />
                                     </Link>
                                 </div>
                                 <p>

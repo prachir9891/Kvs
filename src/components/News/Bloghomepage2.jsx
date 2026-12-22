@@ -7,7 +7,7 @@ function Bloghomepage2() {
       <div className="blog-details-image mb-4">
         <img
           src={blogImg3}
-          alt="Inside Safe EMI Locker"
+          alt="Inside KVS Solution"
           style={{ width: "100%", borderRadius: "8px" }}
         />
       </div>
@@ -22,11 +22,11 @@ function Bloghomepage2() {
       </div>
 
       <h2 className="blog-title mb-4">
-        Inside Safe EMI Locker: Smart Device Locking Explained
+        Inside KVS Solution: Smart Device Locking Explained
       </h2>
 
       <p>
-        Safe EMI Locker is designed to intelligently control device access
+        KVS Solution is designed to intelligently control device access
         during the financing period using secure digital locking mechanisms.
       </p>
 

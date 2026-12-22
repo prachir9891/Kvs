@@ -65,7 +65,7 @@ function AboutUsCopy() {
                         <div className="col-lg-10">
                             <div className="appie-section-title text-center">
                                 <span className="kvs-section-eyebrow">Distributor Network Console</span>
-                                <h3 className="appie-title">What Safe EMI Locker Enables For Distributors</h3>
+                                <h3 className="appie-title">What KVS Solution Enables For Distributors</h3>
                                 <p>
                                     Supply locking keys across your retail network, monitor territory activations in real time, and automate EMI recovery to protect capital and scale faster.
                                 </p>

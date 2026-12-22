@@ -13,8 +13,8 @@ const HOMEPAGE_BLOGS = [
         date: 'July 14, 2022',
     },
     {
-        title: 'Inside Safe EMI Locker: Smart Device Locking Explained',
-        to: '/blogs/inside-safe-emi-locker-smart-device-locking-explained',
+        title: 'Inside KVS Solution: Smart Device Locking Explained',
+        to: '/blogs/inside-kvs-solution-smart-device-locking-explained',
         img: BlogFive,
         date: 'July 14, 2022',
     },

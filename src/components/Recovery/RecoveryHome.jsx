@@ -35,7 +35,7 @@ const partnerCards = [
         points: ['Bulk locking key allocation', 'Retailer onboarding and key balances', 'Network-wide activation visibility'],
     },
     {
-        role: 'For retailers', title: 'Sell on EMI. Recover with ease.', description: 'Use your distributor’s keys to protect device sales and manage customer installments with Safe EMI Locker.', to: '/for-retailers', Icon: Store, kind: 'retailer',
+        role: 'For retailers', title: 'Sell on EMI. Recover with ease.', description: 'Use your distributor’s keys to protect device sales and manage customer installments with KVS Solution.', to: '/for-retailers', Icon: Store, kind: 'retailer',
         points: ['Fast device activation at checkout', 'Customer EMI and overdue tracking', 'Automated lock and unlock workflow'],
     },
 ];
@@ -63,7 +63,7 @@ export function NetworkSection() {
                     <div className="recovery-network-copy recovery-reveal">
                         <span className="recovery-kicker">Our business model</span>
                         <h2>One platform.<br />An entire <em>recovery network.</em></h2>
-                        <p>Distributors provide the reach. Retailers bring the customers. KVS Solutions connects both through Safe EMI Locker, making device-financed sales and EMI recovery easier to manage at scale.</p>
+                        <p>Distributors provide the reach. Retailers bring the customers. KVS Solution connects both, making device-financed sales and EMI recovery easier to manage at scale.</p>
                         <div className="recovery-network-points">
                             <div><span className="recovery-icon-box"><Network size={21} /></span><div><strong>Connected key distribution</strong><p>Allocate and activate keys across the existing retail network.</p></div></div>
                             <div><span className="recovery-icon-box"><Wallet size={21} /></span><div><strong>Continuous EMI recovery</strong><p>Manage customer payment schedules and device access from the app.</p></div></div>
@@ -100,7 +100,7 @@ export function WorkflowSection() {
         <section className="recovery-section recovery-workflow" id="how-it-works">
             <div className="recovery-container">
                 <div className="recovery-section-heading recovery-reveal">
-                    <span className="recovery-kicker">How Safe EMI Locker works</span>
+                    <span className="recovery-kicker">How KVS Solution works</span>
                     <h2>From device sale<br className="recovery-mobile-break" /> to EMI recovery.</h2>
                     <p>A simple connected workflow for distributors, retail partners and financed devices.</p>
                 </div>
@@ -181,7 +181,7 @@ function ProtectionSection() {
                 <div className="recovery-reveal">
                     <span className="recovery-kicker">Smarter device financing</span>
                     <h2>Protect every sale.<br />Improve every collection.</h2>
-                    <p>Safe EMI Locker brings device controls and payment tracking together so your team can spend more time growing the business.</p>
+                    <p>KVS Solution brings device controls and payment tracking together so your team can spend more time growing the business.</p>
                     <div className="recovery-protection-features">
                         <div><span className="recovery-icon-box"><LockKeyhole size={22} /></span><div><h3>EMI-based device control</h3><p>Manage overdue device locks and restore access after payment confirmation.</p></div></div>
                         <div><span className="recovery-icon-box"><ChartNoAxesCombined size={22} /></span><div><h3>Collection visibility</h3><p>Track device activations, pending EMIs and collected installments in one place.</p></div></div>
@@ -195,10 +195,10 @@ function ProtectionSection() {
 
 function RecoveryFAQ() {
     const items = [
-        ['What is Safe EMI Locker?', 'Safe EMI Locker is KVS Solutions’ EMI recovery and device protection application. It helps distributors allocate locking keys and retailers manage financed devices, payment schedules and EMI-based device access.'],
+        ['What is KVS Solution?', 'KVS Solution is an EMI recovery and device protection application. It helps distributors allocate locking keys and retailers manage financed devices, payment schedules and EMI-based device access.'],
         ['How do distributors and retailers work together?', 'Distributors procure locking keys from KVS Solutions and allocate them across their retailer network. Retailers use those keys to enroll financed devices and manage EMI recovery.'],
         ['How does the device lock and unlock process work?', 'An overdue installment can trigger device locking according to the EMI schedule. Once payment is confirmed, the retailer can restore device access through the recovery workflow.'],
-        ['How can I become a KVS partner?', 'Contact our onboarding team with your business details. We can help you get set up as a distributor or retailer and access the Safe EMI Locker application.'],
+        ['How can I become a KVS partner?', 'Contact our onboarding team with your business details. We can help you get set up as a distributor or retailer and access the KVS Solution application.'],
     ];
     return (
         <section className="recovery-section recovery-faq">
@@ -228,7 +228,7 @@ export default function RecoveryHome() {
                     <div className="recovery-hero-background" aria-hidden="true" />
                     <div className="recovery-container recovery-hero-grid">
                         <div className="recovery-hero-copy">
-                            <span className="recovery-hero-eyebrow"><span className="recovery-live-dot" /> Safe EMI Locker by KVS Solutions</span>
+                            <span className="recovery-hero-eyebrow"><span className="recovery-live-dot" /> KVS Solution · EMI recovery platform</span>
                             <h1>Effortless<br />EMI recovery.<br /><em>Connected growth.</em></h1>
                             <p>Empower your distributor and retailer network with smart EMI locking, device protection and seamless payment recovery.</p>
                             <div className="recovery-hero-actions">

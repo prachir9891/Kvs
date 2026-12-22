@@ -13,7 +13,7 @@ const partnerContent = {
         label: 'For distributors',
         heading: 'Build a stronger distributor network.',
         accent: 'Recover EMIs at scale.',
-        description: 'Connect your retail partners to Safe EMI Locker. Allocate EMI locking keys, manage device activations and support easier payment recovery across your existing network.',
+        description: 'Connect your retail partners to KVS Solution. Allocate EMI locking keys, manage device activations and support easier payment recovery across your existing network.',
         cta: 'Become a distributor',
         image: networkImage,
         imageAlt: 'A distributor hub connecting multiple retail stores and customer devices',
@@ -26,13 +26,13 @@ const partnerContent = {
         ],
         steps: ['Get onboarded as a KVS distributor', 'Receive and allocate EMI locking keys', 'Activate and support your retailer network'],
         crossLink: '/for-retailers',
-        crossLabel: 'See how retailers use Safe EMI Locker',
+        crossLabel: 'See how retailers use KVS Solution',
     },
     retailer: {
         label: 'For retailers',
         heading: 'Sell devices on EMI with confidence.',
         accent: 'Recover payments easily.',
-        description: 'Get locking keys through your distributor, enroll devices at checkout and manage customer installments through the Safe EMI Locker app.',
+        description: 'Get locking keys through your distributor, enroll devices at checkout and manage customer installments through the KVS Solution app.',
         cta: 'Become a retailer',
         image: retailerImage,
         imageAlt: 'A smartphone with a protective shield and locking key',
@@ -43,7 +43,7 @@ const partnerContent = {
             { Icon: LockKeyhole, title: 'EMI lock and unlock control', description: 'Manage overdue locks and restore device access after payment confirmation.' },
             { Icon: ClipboardCheck, title: 'Customer EMI tracking', description: 'View active devices, pending payments and collected installments in one dashboard.' },
         ],
-        steps: ['Connect with your distributor', 'Activate Safe EMI Locker on financed devices', 'Track EMI schedules and collections'],
+        steps: ['Connect with your distributor', 'Activate KVS Solution on financed devices', 'Track EMI schedules and collections'],
         crossLink: '/for-distributors',
         crossLabel: 'Explore the distributor network',
     },
@@ -69,7 +69,7 @@ export default function PartnerPage({ role }) {
                         </div>
                         <div className="recovery-partner-hero-visual" onPointerMove={moveTilt} onPointerLeave={resetTilt}>
                             <img src={content.image} alt={content.imageAlt} />
-                            <div className="recovery-network-caption"><span className="recovery-icon-box"><content.Icon size={24} /></span><div><strong>Safe EMI Locker</strong><small>{content.label}</small></div></div>
+                            <div className="recovery-network-caption"><span className="recovery-icon-box"><content.Icon size={24} /></span><div><strong>KVS Solution</strong><small>{content.label}</small></div></div>
                         </div>
                     </div>
                 </section>

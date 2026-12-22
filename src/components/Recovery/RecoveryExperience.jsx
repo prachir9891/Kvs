@@ -90,7 +90,7 @@ export function RecoveryExperience() {
                             <div className="recovery-device-screen">
                                 <div className="recovery-device-top"><span>9:41</span><div><Signal size={12} /><Wifi size={12} /><span className="recovery-battery" /></div></div>
                                 <div className="recovery-device-camera" />
-                                <div className="recovery-device-brand"><ShieldCheck size={17} /> Safe EMI Locker</div>
+                                <div className="recovery-device-brand"><ShieldCheck size={17} /> KVS Solution</div>
                                 <div className="recovery-device-content" key={state.tone}>
                                     <div className="recovery-device-icon"><Icon size={43} strokeWidth={1.7} /></div>
                                     <div className="recovery-device-status">{state.status}</div>
@@ -178,7 +178,7 @@ export function AppExperience() {
         <section className="recovery-section recovery-app-section" id="app">
             <div className="recovery-container recovery-app-grid">
                 <div className="recovery-app-copy recovery-reveal">
-                    <span className="recovery-kicker">Safe EMI Locker app</span>
+                    <span className="recovery-kicker">KVS Solution app</span>
                     <h2>Everything you need.<br />Right in your pocket.</h2>
                     <p>Give your retail business a single place to activate devices, manage locking keys and stay on top of EMI collections.</p>
                     <div className="recovery-app-tabs" aria-label="Explore app screens">
@@ -196,9 +196,9 @@ export function AppExperience() {
                     <div className="recovery-app-orbit" aria-hidden="true" />
                     <div className="recovery-app-phone recovery-app-phone-back" aria-hidden="true"><img src={appScreens[(index + 1) % appScreens.length].image} alt="" loading="lazy" /></div>
                     <div className="recovery-app-phone recovery-app-phone-front">
-                        <img key={selected.image} src={selected.image} alt={selected.label + ' in Safe EMI Locker'} loading="lazy" />
+                        <img key={selected.image} src={selected.image} alt={selected.label + ' in KVS Solution'} loading="lazy" />
                     </div>
-                    <div className="recovery-app-caption"><span className="recovery-icon-box"><CheckCircle2 size={19} /></span><div><b>{selected.label}</b><small>Safe EMI Locker</small></div></div>
+                    <div className="recovery-app-caption"><span className="recovery-icon-box"><CheckCircle2 size={19} /></span><div><b>{selected.label}</b><small>KVS Solution</small></div></div>
                 </div>
             </div>
         </section>

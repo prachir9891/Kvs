@@ -71,7 +71,7 @@ export function RecoveryFooter() {
                 <div className="recovery-footer-grid">
                     <div className="recovery-footer-about">
                         <Link to="/" className="recovery-brand"><img src={logo} alt="KVS Solutions" /></Link>
-                        <p>Safe EMI Locker connects distributors and retailers to help businesses protect financed devices and recover EMIs.</p>
+                        <p>KVS Solution connects distributors and retailers to help businesses protect financed devices and recover EMIs.</p>
                         <span className="recovery-footer-location">Based in Bengaluru, India</span>
                     </div>
                     <div>
@@ -79,7 +79,7 @@ export function RecoveryFooter() {
                         <Link to="/for-distributors">For distributors</Link>
                         <Link to="/for-retailers">For retailers</Link>
                         <Link to="/#how-it-works">How it works</Link>
-                        <Link to="/#app">Safe EMI Locker app</Link>
+                        <Link to="/#app">KVS Solution app</Link>
                     </div>
                     <div>
                         <h3>Company</h3>
@@ -114,7 +114,7 @@ export function PartnerCTA() {
                     <div>
                         <span className="recovery-kicker recovery-kicker-light">Join the KVS network</span>
                         <h2>Ready to simplify<br />your EMI recovery?</h2>
-                        <p>Connect with our team to onboard your business and take the next step with Safe EMI Locker.</p>
+                        <p>Connect with our team to onboard your business and take the next step with KVS Solution.</p>
                     </div>
                     <div className="recovery-cta-actions">
                         <Link to="/contact" className="recovery-button recovery-button-highlight">Become a partner <ArrowRight size={19} /></Link>

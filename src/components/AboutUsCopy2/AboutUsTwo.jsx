@@ -63,7 +63,7 @@ function AboutUsCopy2() {
                         <div className="col-lg-9">
                             <div className="appie-section-title text-center">
                                 <span className="kvs-section-eyebrow">Retailer POS &amp; Recovery</span>
-                                <h3 className="appie-title">What Safe EMI Locker Enables for Retailers</h3>
+                                <h3 className="appie-title">What KVS Solution Enables for Retailers</h3>
                                 <p>
                                     Everything you need to leverage your distributor key network, sell EMI-financed devices securely, and recover payments with ease.
                                 </p>

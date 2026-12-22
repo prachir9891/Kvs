@@ -24,7 +24,7 @@ export default function Contact() {
             'Email: ' + data.get('email'),
             'Phone: ' + data.get('phone'),
         ].join('\n');
-        const subject = 'Safe EMI Locker inquiry - ' + data.get('type');
+        const subject = 'KVS Solution inquiry - ' + data.get('type');
         window.location.href = 'mailto:kvslocker39@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
         setDraftOpened(true);
     }
@@ -56,7 +56,7 @@ export default function Contact() {
                         </aside>
                         <div className="recovery-contact-form">
                             <h2>Partner inquiry</h2>
-                            <p>Tell us about your business. We'll help you get started with Safe EMI Locker.</p>
+                            <p>Tell us about your business. We'll help you get started with KVS Solution.</p>
                             <form onSubmit={handleSubmit}>
                                 <div className="recovery-form-row">
                                     <label>Full name<input name="name" autoComplete="name" required placeholder="Your name" /></label>

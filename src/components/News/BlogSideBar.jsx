@@ -1,9 +1,9 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import BlogImg1 from "../../assets/images/blog/PP.png";
-import BlogImg2 from "../../assets/images/blog/PP.png";
-import BlogImg3 from "../../assets/images/blog/PP.png";
-import BlogImg4 from "../../assets/images/blog/PP.png";
+import BlogImg1 from "../../assets/images/blog/editorial/distributor.png";
+import BlogImg2 from "../../assets/images/blog/editorial/guide.png";
+import BlogImg3 from "../../assets/images/blog/editorial/retail.png";
+import BlogImg4 from "../../assets/images/blog/editorial/security.png";
 
 function BlogSideBar() {
   return (
